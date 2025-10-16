@@ -35,8 +35,8 @@ def build_graph():
         "AuditAgent": AuditAgent("Audit"),
         "AnswerAgent": AnswerAgent(
             project_name="Microfinance SLR",
-            api_token="dG9rbgGP3FpGx3VG+JMRAbrfdKqRYHYabmE7Otcs95hy2Hxu9gBQu/Odvmw5fguQ1g/vaQE5JkJRygEyNC7YJsxustBhb7c1QOlasFZxFnRwbAjt17Y5AvgPOmZB/egmgIauC38fF2ZQ2Fj7RqdDAOTqMzdZOHnNhSTr",
-            org_id="0199eeb3-42c6-75fb-8135-02f70eae94df"
+            api_token="",
+            org_id=""
         ),
     }
 
