@@ -1,0 +1,8 @@
+EMBED_MODEL: "mxbai-embed-large"
+PINECONE_API_KEY: "pcsk_5NfKxi_AyMzE3QDwF2Md8LYkitDnhWUxCTc1XKtpXHq9RfMw2RenYbvszSsZvWqWExzibR"
+PINECONE_INDEX: "multi-agent-embedded-slr"
+EMBED_DIM: 1024
+METRIC: cosine
+CLOUD: aws
+REGION: us-east-1
+GEN_MODEL: "llama3.1"
